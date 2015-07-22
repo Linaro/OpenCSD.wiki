@@ -45,7 +45,7 @@ project and are reviewed and approved by the project board.
 As during this phase the codebase is being created, rules for change 
 review are less strict comparing to the later phases. Each project 
 engineer is working on his/her own branch on 
-[Project's GitHub repository|https://github.com/Linaro/OpenCSD]. Changes 
+[[Project's GitHub repository|https://github.com/Linaro/OpenCSD]]. Changes 
 are developed by each engineer and committed to their respective 
 branches, one functional change at a time. Ideally, any change in git 
 revision log should be compilable, runnable and bringing no regressions 
