@@ -111,7 +111,7 @@ coding guidelines for the project, etc. As a final step of review a pull
 request gets accepted or cancelled, with comments resulting from a 
 completed review describing the changes needed to get it accepted.
 
-№№№№ End of Phase
+#### End of Phase
 This phase’s duration is one release cycle. The formal project is deemed 
 completed as soon as the project team makes a release of the code 
 developed during this phase. Linaro will continue providing the 
